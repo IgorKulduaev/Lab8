@@ -1,5 +1,4 @@
 ﻿using System.Globalization;
-using static System.Runtime.InteropServices.JavaScript.JSType;
 //Работа с датами и временем Базовый уровень 1 задание
 //Console.WriteLine("Введите дату в формате ДД.ММ.ГГГГ:");
 //DateTime date = DateTime.Parse(Console.ReadLine());
@@ -32,4 +31,5 @@ if (remainingTime.TotalHours > 0)
 else
 {
     Console.WriteLine($"Срок годности истек! Просрочка составляет: {Math.Abs(remainingTime.TotalHours):F1} ч.");
+
 }
